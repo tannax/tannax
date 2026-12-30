@@ -6,7 +6,7 @@
 
   ---
 
-  🔗 [LinkedIn](https://www.linkedin.com/in/eduardo-gomes-89a154192/) · 💻 [GitHub](https://github.com/tannax)
+  🔗 [LinkedIn](https://www.linkedin.com/in/eduardogomeswebdev/) · 💻 [GitHub](https://github.com/tannax)
 
   ---
 

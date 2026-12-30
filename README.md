@@ -1,6 +1,6 @@
 <div align="center">
 
-  # ⚡ tannax
+  # ⚡ EDUARDO GOMES - DESENVOLVEDOR WEB
 
   `Hello World` · `📸 smile`
 

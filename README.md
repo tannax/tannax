@@ -1,6 +1,6 @@
 <div align="center">
 
-  # ⚡ EDUARDO GOMES - DESENVOLVEDOR WEB
+  #  EDUARDO GOMES - DESENVOLVEDOR WEB
 
   `Hello World` · `📸 smile`
 
